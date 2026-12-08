@@ -4,6 +4,17 @@ A standalone, public-safe reproduction using three synthetic workspace projects
 and Nx **24.1.1**. No private packages, application source, credentials or
 registry access are required.
 
+## What this repo shows
+
+Nx helps speed up our automated checks by choosing which parts of an application
+need checking after a change. This repo demonstrates a case where its optional
+"auto" mode can miss a part that needs checking: a dependency changes, but Nx
+sees the same overall collection of packages and assumes nothing changed. A
+proposed upstream fix catches one form of this problem but still misses another.
+Our small safety guard catches both by checking everything whenever the change
+is uncertain, but that gives up the speed benefit for typical dependency
+updates. We should keep the safer setting until the missing cases are fixed.
+
 ## Run
 
 Requires Node.js 22.12+ and npm. From this directory:
