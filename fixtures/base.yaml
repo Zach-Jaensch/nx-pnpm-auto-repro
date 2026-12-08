@@ -1,0 +1,47 @@
+lockfileVersion: "9.0"
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+importers:
+  .: {}
+  apps/consumer:
+    dependencies:
+      demo-host:
+        specifier: 1.0.0
+        version: 1.0.0
+      demo-leaf:
+        specifier: ^1.0.0
+        version: 1.0.0
+  apps/keep-old:
+    dependencies:
+      demo-leaf:
+        specifier: 1.0.0
+        version: 1.0.0
+  apps/keep-new:
+    dependencies:
+      demo-unrelated:
+        specifier: 1.0.0
+        version: 1.0.0
+      demo-leaf:
+        specifier: 1.1.0
+        version: 1.1.0
+packages:
+  demo-unrelated@1.0.0:
+    resolution:
+      integrity: sha512-dW5yZWxhdGVk
+  demo-host@1.0.0:
+    resolution:
+      integrity: sha512-aG9zdA==
+  demo-leaf@1.0.0:
+    resolution:
+      integrity: sha512-b2xk
+  demo-leaf@1.1.0:
+    resolution:
+      integrity: sha512-bmV3
+snapshots:
+  demo-unrelated@1.0.0: {}
+  demo-host@1.0.0:
+    dependencies:
+      demo-leaf: 1.0.0
+  demo-leaf@1.0.0: {}
+  demo-leaf@1.1.0: {}

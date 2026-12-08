@@ -1,0 +1,9 @@
+{
+  "name": "repro",
+  "targets": {
+    "verify": {
+      "command": "node --test reproduction.test.mjs",
+      "cache": false
+    }
+  }
+}
